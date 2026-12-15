@@ -25,16 +25,16 @@ export const projects: Project[] = [
       es: "DZ Trainer",
     },
     tag: {
-      en: "Landing · Pro bono",
-      es: "Landing · Pro bono",
+      en: "Landing · In production",
+      es: "Landing · En producción",
     },
     problem: {
       en: "David Zapata, a personal trainer with 12 years of experience, coached clients across Colombia over WhatsApp but had no website of his own: no place to explain his plans, show who he trains or turn a Google search into a conversation.",
       es: "David Zapata, entrenador personal con 12 años de experiencia, acompañaba alumnos en toda Colombia por WhatsApp pero no tenía sitio propio: ningún lugar donde explicar sus planes, mostrar a quién entrena ni convertir una búsqueda en Google en una conversación.",
     },
     solution: {
-      en: "I designed and built the landing as a gift: Astro with no client-side framework, his real photos and reviews, and a hero that recreates the actual coaching flow — a WhatsApp chat inside an iPhone mockup that ends with the weekly plan in Excel. Every call to action opens WhatsApp with a pre-filled message per service. I set up SEO from the start (schema.org structured data, sitemap, llms.txt for AI search) and deployed it on Cloudflare Pages with a redirect to a single canonical domain.",
-      es: "Diseñé y construí la landing como regalo: Astro sin framework en el cliente, sus fotos y reseñas reales, y un hero que recrea el flujo real de trabajo — un chat de WhatsApp dentro de un mock de iPhone que termina con el plan semanal en Excel. Cada llamado a la acción abre WhatsApp con un mensaje prellenado por servicio. Configuré el SEO desde el inicio (datos estructurados schema.org, sitemap, llms.txt para buscadores con IA) y lo desplegué en Cloudflare Pages con redirección a un único dominio canónico.",
+      en: "I designed and built the landing end to end: Astro with no client-side framework, his real photos and reviews, and a hero that recreates the actual coaching flow — a WhatsApp chat inside an iPhone mockup that ends with the weekly plan in Excel. Every call to action opens WhatsApp with a pre-filled message per service. I set up SEO from the start (schema.org structured data, sitemap, llms.txt for AI search) and deployed it on Cloudflare Pages with a redirect to a single canonical domain.",
+      es: "Diseñé y construí la landing de punta a punta: Astro sin framework en el cliente, sus fotos y reseñas reales, y un hero que recrea el flujo real de trabajo — un chat de WhatsApp dentro de un mock de iPhone que termina con el plan semanal en Excel. Cada llamado a la acción abre WhatsApp con un mensaje prellenado por servicio. Configuré el SEO desde el inicio (datos estructurados schema.org, sitemap, llms.txt para buscadores con IA) y lo desplegué en Cloudflare Pages con redirección a un único dominio canónico.",
     },
     result: {
       en: "The site is live at dztrainer.com: David now has his own address to share, and every visit is one tap away from a WhatsApp conversation with him.",
